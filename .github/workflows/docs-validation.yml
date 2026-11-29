@@ -7,6 +7,7 @@ on:
       - ".markdownlint-cli2.jsonc"
       - ".github/puppeteer-config.json"
       - ".github/workflows/docs-validation.yml"
+      - "scripts/**"
   push:
     branches: [main]
     paths:
@@ -14,6 +15,7 @@ on:
       - ".markdownlint-cli2.jsonc"
       - ".github/puppeteer-config.json"
       - ".github/workflows/docs-validation.yml"
+      - "scripts/**"
 
 permissions:
   contents: read
@@ -67,3 +69,44 @@ jobs:
             echo "One or more Mermaid diagrams failed to render."
             exit 1
           fi
+
+  guide-inventory:
+    name: Guide inventory
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - name: Read pinned guide commit
+        id: guide
+        run: |
+          set -euo pipefail
+
+          page=content/en/docs/tool-mapping/cybersecurity-guide-inventory.md
+          commit="$(python3 -B -c '
+          import re
+          import sys
+
+          text = open(sys.argv[1], encoding="utf-8").read()
+          front = re.match(r"---\n(.*?\n)---\n", text, re.S)
+          found = re.findall(r"^guide_commit:.*$", front.group(1) if front else "", re.M)
+          if len(found) != 1:
+              sys.exit(f"expected one guide_commit line in the front matter, found {len(found)}")
+          match = re.fullmatch(r"guide_commit: [\x22]([0-9a-f]{40})[\x22]", found[0])
+          if not match:
+              sys.exit(f"guide_commit is not a quoted 40-character lowercase SHA: {found[0]!r}")
+          print(match.group(1))
+          ' "$page")"
+          echo "commit=$commit" >> "$GITHUB_OUTPUT"
+      - name: Check out the guide at the pinned commit
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          repository: cdfoundation/CICD-Cybersecurity
+          ref: ${{ steps.guide.outputs.commit }}
+          path: .guide-src
+          persist-credentials: false
+      - name: Run inventory script tests
+        run: python3 -m unittest discover -s scripts -p 'test_*.py'
+      - name: Check inventory page against the guide
+        run: python3 scripts/guide_inventory.py --check --guide .guide-src
