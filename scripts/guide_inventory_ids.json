@@ -1,0 +1,1913 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "AI-1-01",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI Agent Identity and Permissions",
+      "reference": "NIST SSDF PO.2, PO.5",
+      "activity": "Agent identity management",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-02",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI Agent Identity and Permissions",
+      "reference": "NIST SSDF PO.5; OWASP LLM06",
+      "activity": "Least-privilege access",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-03",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI Agent Identity and Permissions",
+      "reference": "NIST SSDF PO.5, PS.1",
+      "activity": "Credential and secrets protection",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-04",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI Agent Identity and Permissions",
+      "reference": "OWASP LLM06",
+      "activity": "Tool authorization",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-05",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI Agent Identity and Permissions",
+      "reference": "NIST SSDF PO.5; OWASP LLM06",
+      "activity": "Agent execution isolation",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-06",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI Agent Identity and Permissions",
+      "reference": "NIST SSDF PS.1, PS.2",
+      "activity": "Change authorization",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-07",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI Agent Identity and Permissions",
+      "reference": "NIST SSDF PO.3; OWASP LLM06",
+      "activity": "Agent activity auditing",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-08",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI Application Threat Modeling",
+      "reference": "NIST SSDF PW.1, PW.2",
+      "activity": "AI application threat modeling",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-09",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI Application Threat Modeling",
+      "reference": "OWASP LLM01",
+      "activity": "Prompt injection risk assessment",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-10",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI Application Threat Modeling",
+      "reference": "OWASP LLM06",
+      "activity": "Excessive agency assessment",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-11",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI Application Threat Modeling",
+      "reference": "OWASP LLM02",
+      "activity": "Sensitive information exposure",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-12",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI Application Threat Modeling",
+      "reference": "OWASP LLM05",
+      "activity": "Unsafe output handling",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-13",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI Application Threat Modeling",
+      "reference": "OWASP LLM08",
+      "activity": "Retrieval and vector security",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-14",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI Application Threat Modeling",
+      "reference": "NIST AI RMF MAP, MEASURE",
+      "activity": "AI risk assessment",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-15",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI Application Threat Modeling",
+      "reference": "NIST SSDF PW.1, PW.2",
+      "activity": "Security requirements definition",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-16",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI Model and Data Supply Chain",
+      "reference": "NIST SSDF PW.4; OWASP LLM03",
+      "activity": "Third-party AI dependency review",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-17",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI Model and Data Supply Chain",
+      "reference": "NIST SP 800-218A; OWASP LLM03",
+      "activity": "AI model provenance",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-18",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI Model and Data Supply Chain",
+      "reference": "NIST SSDF PS.2, PS.3",
+      "activity": "Model integrity verification",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-19",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI Model and Data Supply Chain",
+      "reference": "NIST SP 800-218A; OWASP LLM04",
+      "activity": "Dataset integrity and poisoning risk",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-20",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI Model and Data Supply Chain",
+      "reference": "NIST SSDF PW.4; OWASP LLM03",
+      "activity": "AI model file security",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-21",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI Model and Data Supply Chain",
+      "reference": "NIST SSDF PW.4",
+      "activity": "Software dependency vulnerability analysis",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-22",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI Model and Data Supply Chain",
+      "reference": "NIST SSDF PW.4",
+      "activity": "License and usage review",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-23",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI Model and Data Supply Chain",
+      "reference": "NIST SSDF PS.3",
+      "activity": "AI component inventory",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-24",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI Model and Data Supply Chain",
+      "reference": "NIST SSDF PS.3; NIST SP 800-218A",
+      "activity": "AI artifact traceability",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-25",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI-Assisted Code Development",
+      "reference": "NIST SSDF PW.5",
+      "activity": "Secure coding practices",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-26",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI-Assisted Code Development",
+      "reference": "NIST SSDF PW.7",
+      "activity": "Code review and analysis",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-27",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI-Assisted Code Development",
+      "reference": "NIST SSDF PW.8",
+      "activity": "Security testing",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-28",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI-Assisted Code Development",
+      "reference": "NIST SSDF PW.4, PW.7",
+      "activity": "Third-party dependency review",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-29",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI-Assisted Code Development",
+      "reference": "NIST SSDF PW.5, PW.7",
+      "activity": "Secrets detection",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-30",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI-Assisted Code Development",
+      "reference": "NIST SSDF PO.1, PO.4",
+      "activity": "Development security policies",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-31",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI-Assisted Code Development",
+      "reference": "NIST SSDF PS.3",
+      "activity": "Software component inventory",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-32",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI-Assisted Code Development",
+      "reference": "NIST SSDF PW.4",
+      "activity": "Licensing and dependency due diligence",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-33",
+      "standard": "AI",
+      "page": "AI/Phase 1/AI-Assisted Code Development",
+      "reference": "NIST SP 800-218A; NIST SSDF PO.3, PW.7",
+      "activity": "AI development accountability",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-34",
+      "standard": "AI",
+      "page": "AI/Phase 1/Prompt and Agent Configuration Security",
+      "reference": "NIST SSDF PS.1",
+      "activity": "Prompt and configuration version control",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-35",
+      "standard": "AI",
+      "page": "AI/Phase 1/Prompt and Agent Configuration Security",
+      "reference": "NIST SSDF PS.1, PS.2",
+      "activity": "Configuration integrity",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-36",
+      "standard": "AI",
+      "page": "AI/Phase 1/Prompt and Agent Configuration Security",
+      "reference": "NIST SSDF PW.7",
+      "activity": "Security review of prompt changes",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-37",
+      "standard": "AI",
+      "page": "AI/Phase 1/Prompt and Agent Configuration Security",
+      "reference": "OWASP LLM01",
+      "activity": "Prompt injection risk reduction",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-38",
+      "standard": "AI",
+      "page": "AI/Phase 1/Prompt and Agent Configuration Security",
+      "reference": "OWASP LLM07",
+      "activity": "System prompt information protection",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-39",
+      "standard": "AI",
+      "page": "AI/Phase 1/Prompt and Agent Configuration Security",
+      "reference": "OWASP LLM06",
+      "activity": "Agent tool configuration security",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-40",
+      "standard": "AI",
+      "page": "AI/Phase 1/Prompt and Agent Configuration Security",
+      "reference": "NIST SSDF PO.5; OWASP LLM06",
+      "activity": "Configuration access control",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-41",
+      "standard": "AI",
+      "page": "AI/Phase 1/Prompt and Agent Configuration Security",
+      "reference": "NIST SSDF PS.1; OWASP LLM01",
+      "activity": "Configuration validation",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-1-42",
+      "standard": "AI",
+      "page": "AI/Phase 1/Prompt and Agent Configuration Security",
+      "reference": "NIST SSDF PO.3, PS.1",
+      "activity": "Configuration change traceability",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-01",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI Model and Artifact Integrity",
+      "reference": "NIST SSDF PS.2; OWASP LLM03",
+      "activity": "Model provenance verification",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-02",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI Model and Artifact Integrity",
+      "reference": "NIST SSDF PS.2",
+      "activity": "Cryptographic model integrity",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-03",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI Model and Artifact Integrity",
+      "reference": "NIST SSDF PW.4; OWASP LLM03",
+      "activity": "Model file security",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-04",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI Model and Artifact Integrity",
+      "reference": "NIST SSDF PW.4, PW.7",
+      "activity": "Model dependency vulnerability analysis",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-05",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI Model and Artifact Integrity",
+      "reference": "NIST SSDF PS.3",
+      "activity": "Model and dependency inventory",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-06",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI Model and Artifact Integrity",
+      "reference": "NIST SSDF PS.2, PS.3",
+      "activity": "Model version traceability",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-07",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI Model and Artifact Integrity",
+      "reference": "NIST SSDF PS.2",
+      "activity": "Build provenance and attestations",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-08",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI Model and Artifact Integrity",
+      "reference": "NIST SSDF PO.1, PS.2",
+      "activity": "Artifact admission policies",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-09",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI Release Evidence and Inventory",
+      "reference": "NIST SSDF PS.3",
+      "activity": "Software component inventory",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-10",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI Release Evidence and Inventory",
+      "reference": "NIST SP 800-218A; NIST SSDF PS.3",
+      "activity": "AI model inventory",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-11",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI Release Evidence and Inventory",
+      "reference": "NIST SSDF PS.1, PS.3",
+      "activity": "Prompt and agent configuration tracking",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-12",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI Release Evidence and Inventory",
+      "reference": "NIST SSDF PS.3",
+      "activity": "AI dependency relationships",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-13",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI Release Evidence and Inventory",
+      "reference": "NIST SSDF PS.2",
+      "activity": "Artifact integrity evidence",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-14",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI Release Evidence and Inventory",
+      "reference": "NIST SSDF PS.2, PS.3",
+      "activity": "Build provenance",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-15",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI Release Evidence and Inventory",
+      "reference": "NIST SSDF PW.8",
+      "activity": "AI security evaluation evidence",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-16",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI Release Evidence and Inventory",
+      "reference": "NIST SSDF PO.3, PS.3",
+      "activity": "Deployment evidence",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-17",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI Release Evidence and Inventory",
+      "reference": "NIST SSDF RV.1, RV.2",
+      "activity": "Vulnerability traceability",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-18",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI Security Testing and Red Teaming",
+      "reference": "OWASP LLM01",
+      "activity": "Prompt injection testing",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-19",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI Security Testing and Red Teaming",
+      "reference": "OWASP LLM02",
+      "activity": "Sensitive information disclosure testing",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-20",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI Security Testing and Red Teaming",
+      "reference": "OWASP LLM05",
+      "activity": "Improper output handling",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-21",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI Security Testing and Red Teaming",
+      "reference": "OWASP LLM06",
+      "activity": "Excessive agency testing",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-22",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI Security Testing and Red Teaming",
+      "reference": "OWASP LLM08",
+      "activity": "RAG and retrieval security testing",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-23",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI Security Testing and Red Teaming",
+      "reference": "OWASP LLM10",
+      "activity": "Resource consumption testing",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-24",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI Security Testing and Red Teaming",
+      "reference": "NIST SSDF PW.8; NIST AI RMF MEASURE",
+      "activity": "Automated security evaluation",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-25",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI Security Testing and Red Teaming",
+      "reference": "NIST SSDF PW.8, RV.2",
+      "activity": "Security regression testing",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-26",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI Security Testing and Red Teaming",
+      "reference": "NIST SSDF PO.1, PW.8",
+      "activity": "Security release gates",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-27",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI-Generated Code Validation",
+      "reference": "NIST SSDF PW.7",
+      "activity": "Static code security analysis",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-28",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI-Generated Code Validation",
+      "reference": "NIST SSDF PW.4, PW.7",
+      "activity": "Dependency vulnerability scanning",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-29",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI-Generated Code Validation",
+      "reference": "NIST SSDF PW.5, PW.7",
+      "activity": "Secrets detection",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-30",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI-Generated Code Validation",
+      "reference": "NIST SSDF PW.8",
+      "activity": "Automated security and regression testing",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-31",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI-Generated Code Validation",
+      "reference": "NIST SSDF PW.8",
+      "activity": "Dependency compatibility validation",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-32",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI-Generated Code Validation",
+      "reference": "NIST SSDF PO.1, PW.7",
+      "activity": "Security policy enforcement",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-33",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI-Generated Code Validation",
+      "reference": "NIST SSDF PS.2",
+      "activity": "Artifact integrity",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-34",
+      "standard": "AI",
+      "page": "AI/Phase 2/AI-Generated Code Validation",
+      "reference": "NIST SSDF PW.7, RV.2",
+      "activity": "Failed validation and remediation tracking",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-35",
+      "standard": "AI",
+      "page": "AI/Phase 2/Secure AI Deployment",
+      "reference": "NIST SSDF PO.5; OWASP LLM06",
+      "activity": "Workload identity and authentication",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-36",
+      "standard": "AI",
+      "page": "AI/Phase 2/Secure AI Deployment",
+      "reference": "NIST SSDF PO.5; OWASP LLM06",
+      "activity": "Least-privilege authorization",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-37",
+      "standard": "AI",
+      "page": "AI/Phase 2/Secure AI Deployment",
+      "reference": "NIST SSDF PO.5",
+      "activity": "Secrets management",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-38",
+      "standard": "AI",
+      "page": "AI/Phase 2/Secure AI Deployment",
+      "reference": "NIST SSDF PO.5",
+      "activity": "Workload isolation",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-39",
+      "standard": "AI",
+      "page": "AI/Phase 2/Secure AI Deployment",
+      "reference": "OWASP LLM06",
+      "activity": "Agent tool authorization",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-40",
+      "standard": "AI",
+      "page": "AI/Phase 2/Secure AI Deployment",
+      "reference": "NIST SSDF PS.2",
+      "activity": "Deployment artifact verification",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-41",
+      "standard": "AI",
+      "page": "AI/Phase 2/Secure AI Deployment",
+      "reference": "NIST SSDF PO.5",
+      "activity": "Network access restrictions",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-42",
+      "standard": "AI",
+      "page": "AI/Phase 2/Secure AI Deployment",
+      "reference": "NIST SSDF PO.1, PS.2",
+      "activity": "Deployment authorization",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-2-43",
+      "standard": "AI",
+      "page": "AI/Phase 2/Secure AI Deployment",
+      "reference": "NIST SSDF PO.3, PS.1",
+      "activity": "Deployment traceability",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-01",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI Agent Activity Monitoring",
+      "reference": "NIST AI RMF MEASURE, MANAGE",
+      "activity": "Agent activity observability",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-02",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI Agent Activity Monitoring",
+      "reference": "NIST CSF PR.AA; OWASP LLM06",
+      "activity": "Agent identity and access monitoring",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-03",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI Agent Activity Monitoring",
+      "reference": "OWASP LLM06",
+      "activity": "Agent tool execution monitoring",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-04",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI Agent Activity Monitoring",
+      "reference": "OWASP LLM01, LLM06",
+      "activity": "Agent instruction manipulation detection",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-05",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI Agent Activity Monitoring",
+      "reference": "NIST CSF DE.CM",
+      "activity": "Suspicious process execution detection",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-06",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI Agent Activity Monitoring",
+      "reference": "NIST CSF PR.AA",
+      "activity": "Agent authorization policy enforcement",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-07",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI Agent Activity Monitoring",
+      "reference": "NIST CSF DE.AE",
+      "activity": "Agent activity correlation",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-08",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI Agent Activity Monitoring",
+      "reference": "NIST CSF RS.MI",
+      "activity": "Agent containment",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-09",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI Agent Activity Monitoring",
+      "reference": "NIST AI RMF MANAGE",
+      "activity": "Agent activity auditing",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-10",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI Incident Response and Recovery",
+      "reference": "NIST CSF DE.CM, DE.AE",
+      "activity": "AI security incident detection",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-11",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI Incident Response and Recovery",
+      "reference": "NIST CSF RS.AN",
+      "activity": "AI incident investigation",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-12",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI Incident Response and Recovery",
+      "reference": "NIST CSF ID.AM, RS.AN",
+      "activity": "Affected AI asset identification",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-13",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI Incident Response and Recovery",
+      "reference": "NIST CSF RS.AN",
+      "activity": "Security evidence preservation",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-14",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI Incident Response and Recovery",
+      "reference": "NIST CSF RS.MI",
+      "activity": "Agent and workload containment",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-15",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI Incident Response and Recovery",
+      "reference": "NIST CSF PR.AA, RS.MI",
+      "activity": "Credential and permission revocation",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-16",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI Incident Response and Recovery",
+      "reference": "NIST CSF RC.RP",
+      "activity": "Trusted artifact recovery",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-17",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI Incident Response and Recovery",
+      "reference": "NIST CSF RC.RP",
+      "activity": "Recovery validation",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-18",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI Incident Response and Recovery",
+      "reference": "NIST CSF RS.MA, RS.AN",
+      "activity": "Incident coordination and tracking",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-19",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI Incident Response and Recovery",
+      "reference": "NIST CSF ID.IM",
+      "activity": "Continuous security improvement",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-20",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI Runtime Security Monitoring",
+      "reference": "NIST AI RMF MEASURE, MANAGE",
+      "activity": "AI application runtime observability",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-21",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI Runtime Security Monitoring",
+      "reference": "OWASP LLM01",
+      "activity": "Prompt injection monitoring",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-22",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI Runtime Security Monitoring",
+      "reference": "OWASP LLM02",
+      "activity": "Sensitive information exposure detection",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-23",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI Runtime Security Monitoring",
+      "reference": "OWASP LLM05, LLM06",
+      "activity": "Suspicious tool execution",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-24",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI Runtime Security Monitoring",
+      "reference": "OWASP LLM10",
+      "activity": "Resource abuse monitoring",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-25",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI Runtime Security Monitoring",
+      "reference": "NIST CSF DE.CM",
+      "activity": "Continuous infrastructure monitoring",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-26",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI Runtime Security Monitoring",
+      "reference": "NIST CSF DE.AE",
+      "activity": "Security event correlation",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-27",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI Runtime Security Monitoring",
+      "reference": "NIST AI RMF MANAGE",
+      "activity": "Runtime policy enforcement",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-28",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI Runtime Security Monitoring",
+      "reference": "NIST CSF DE.CM, RS.AN",
+      "activity": "Security investigation and evidence",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-29",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI-Assisted Vulnerability Remediation",
+      "reference": "NIST SSDF RV.1",
+      "activity": "Vulnerability identification",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-30",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI-Assisted Vulnerability Remediation",
+      "reference": "NIST SSDF RV.1; NIST CSF ID.RA",
+      "activity": "Affected deployment identification",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-31",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI-Assisted Vulnerability Remediation",
+      "reference": "NIST SSDF RV.2",
+      "activity": "AI-assisted remediation analysis",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-32",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI-Assisted Vulnerability Remediation",
+      "reference": "NIST SSDF RV.2",
+      "activity": "Dependency upgrade preparation",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-33",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI-Assisted Vulnerability Remediation",
+      "reference": "NIST SSDF PW.7, PW.8",
+      "activity": "Independent remediation validation",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-34",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI-Assisted Vulnerability Remediation",
+      "reference": "NIST SSDF RV.2",
+      "activity": "Unsafe remediation detection",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-35",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI-Assisted Vulnerability Remediation",
+      "reference": "NIST SSDF RV.2",
+      "activity": "Unresolved vulnerability tracking",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-36",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI-Assisted Vulnerability Remediation",
+      "reference": "NIST SSDF PO.1, PW.7",
+      "activity": "Remediation authorization",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-37",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI-Assisted Vulnerability Remediation",
+      "reference": "NIST SSDF RV.2",
+      "activity": "Post-deployment remediation verification",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-38",
+      "standard": "AI",
+      "page": "AI/Phase 3/AI-Assisted Vulnerability Remediation",
+      "reference": "NIST SSDF RV.3",
+      "activity": "Remediation effectiveness analysis",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-39",
+      "standard": "AI",
+      "page": "AI/Phase 3/Continuous AI Vulnerability Management",
+      "reference": "NIST SSDF PS.3; NIST CSF ID.AM",
+      "activity": "Deployed AI component inventory",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-40",
+      "standard": "AI",
+      "page": "AI/Phase 3/Continuous AI Vulnerability Management",
+      "reference": "NIST SSDF RV.1",
+      "activity": "Continuous vulnerability intelligence",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-41",
+      "standard": "AI",
+      "page": "AI/Phase 3/Continuous AI Vulnerability Management",
+      "reference": "NIST SSDF RV.1; NIST CSF ID.RA",
+      "activity": "Deployed vulnerability correlation",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-42",
+      "standard": "AI",
+      "page": "AI/Phase 3/Continuous AI Vulnerability Management",
+      "reference": "NIST SSDF RV.1",
+      "activity": "Container and dependency vulnerability assessment",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-43",
+      "standard": "AI",
+      "page": "AI/Phase 3/Continuous AI Vulnerability Management",
+      "reference": "NIST CSF ID.RA",
+      "activity": "Vulnerability prioritization",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-44",
+      "standard": "AI",
+      "page": "AI/Phase 3/Continuous AI Vulnerability Management",
+      "reference": "NIST SSDF PS.3, RV.1",
+      "activity": "Affected application identification",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-45",
+      "standard": "AI",
+      "page": "AI/Phase 3/Continuous AI Vulnerability Management",
+      "reference": "NIST SSDF RV.2",
+      "activity": "Remediation tracking",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-46",
+      "standard": "AI",
+      "page": "AI/Phase 3/Continuous AI Vulnerability Management",
+      "reference": "NIST SSDF RV.2",
+      "activity": "Remediation verification",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-47",
+      "standard": "AI",
+      "page": "AI/Phase 3/Continuous AI Vulnerability Management",
+      "reference": "OWASP LLM01; NIST AI RMF MEASURE",
+      "activity": "Prompt injection risk assessment",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-48",
+      "standard": "AI",
+      "page": "AI/Phase 3/Continuous AI Vulnerability Management",
+      "reference": "OWASP LLM02; NIST AI RMF MEASURE",
+      "activity": "Sensitive information disclosure",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-49",
+      "standard": "AI",
+      "page": "AI/Phase 3/Continuous AI Vulnerability Management",
+      "reference": "OWASP LLM05",
+      "activity": "Unsafe output handling",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-50",
+      "standard": "AI",
+      "page": "AI/Phase 3/Continuous AI Vulnerability Management",
+      "reference": "OWASP LLM06; NIST AI RMF MANAGE",
+      "activity": "Excessive agency and agent permissions",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-51",
+      "standard": "AI",
+      "page": "AI/Phase 3/Continuous AI Vulnerability Management",
+      "reference": "OWASP LLM08; NIST AI RMF MEASURE",
+      "activity": "Retrieval and vector security",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-52",
+      "standard": "AI",
+      "page": "AI/Phase 3/Continuous AI Vulnerability Management",
+      "reference": "NIST AI RMF MEASURE, MANAGE",
+      "activity": "Continuous AI security evaluation",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-53",
+      "standard": "AI",
+      "page": "AI/Phase 3/Continuous AI Vulnerability Management",
+      "reference": "NIST AI RMF MANAGE; NIST CSF DE.CM",
+      "activity": "AI runtime security monitoring",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "AI-3-54",
+      "standard": "AI",
+      "page": "AI/Phase 3/Continuous AI Vulnerability Management",
+      "reference": "NIST AI RMF MANAGE",
+      "activity": "AI behavioral risk tracking",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-1-01",
+      "standard": "CRA",
+      "page": "CRA/Phase 1/CRA Security Risk Assessment",
+      "reference": "Article 13(2)–(3)",
+      "activity": "Cybersecurity risk assessment",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-1-02",
+      "standard": "CRA",
+      "page": "CRA/Phase 1/CRA Security Risk Assessment",
+      "reference": "Article 13(3)",
+      "activity": "Threat identification and analysis",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-1-03",
+      "standard": "CRA",
+      "page": "CRA/Phase 1/CRA Security Risk Assessment",
+      "reference": "Article 13(4), Article 31, Annex VII",
+      "activity": "Risk assessment documentation",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-1-04",
+      "standard": "CRA",
+      "page": "CRA/Phase 1/CRA Security Risk Assessment",
+      "reference": "Annex I, Part I(1)",
+      "activity": "Risk-based security controls",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-1-05",
+      "standard": "CRA",
+      "page": "CRA/Phase 1/Secure-by-Design Requirements",
+      "reference": "Annex I, Part I(1)",
+      "activity": "Secure-by-design development",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-1-06",
+      "standard": "CRA",
+      "page": "CRA/Phase 1/Secure-by-Design Requirements",
+      "reference": "Annex I, Part I(2)(b)",
+      "activity": "Secure default configurations",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-1-07",
+      "standard": "CRA",
+      "page": "CRA/Phase 1/Secure-by-Design Requirements",
+      "reference": "Annex I, Part I(2)(d)–(f)",
+      "activity": "Access control and data protection",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-1-08",
+      "standard": "CRA",
+      "page": "CRA/Phase 1/Secure-by-Design Requirements",
+      "reference": "Annex I, Part I(2)(g)",
+      "activity": "Data minimization",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-1-09",
+      "standard": "CRA",
+      "page": "CRA/Phase 1/Secure-by-Design Requirements",
+      "reference": "Annex I, Part I(2)(j)–(k)",
+      "activity": "Attack surface reduction and exploit mitigation",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-1-10",
+      "standard": "CRA",
+      "page": "CRA/Phase 1/Secure-by-Design Requirements",
+      "reference": "Annex I, Part I(2)(c)",
+      "activity": "Security update readiness",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-1-11",
+      "standard": "CRA",
+      "page": "CRA/Phase 1/Third-Party Dependency Due Diligence",
+      "reference": "Article 13(5)",
+      "activity": "Third-party dependency due diligence",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-1-12",
+      "standard": "CRA",
+      "page": "CRA/Phase 1/Third-Party Dependency Due Diligence",
+      "reference": "Article 13(5)",
+      "activity": "Open-source project security assessment",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-1-13",
+      "standard": "CRA",
+      "page": "CRA/Phase 1/Third-Party Dependency Due Diligence",
+      "reference": "Annex I, Part II(1)",
+      "activity": "Dependency identification and inventory",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-1-14",
+      "standard": "CRA",
+      "page": "CRA/Phase 1/Third-Party Dependency Due Diligence",
+      "reference": "Annex I, Part II(1)–(2)",
+      "activity": "Known vulnerability identification",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-1-15",
+      "standard": "CRA",
+      "page": "CRA/Phase 1/Third-Party Dependency Due Diligence",
+      "reference": "Article 13(5)–(6)",
+      "activity": "Dependency vulnerability response",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-1-16",
+      "standard": "CRA",
+      "page": "CRA/Phase 1/Vulnerability Disclosure Preparation",
+      "reference": "Annex I, Part II(5)",
+      "activity": "Coordinated vulnerability disclosure policy",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-1-17",
+      "standard": "CRA",
+      "page": "CRA/Phase 1/Vulnerability Disclosure Preparation",
+      "reference": "Annex I, Part II(6)",
+      "activity": "Vulnerability reporting contact",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-1-18",
+      "standard": "CRA",
+      "page": "CRA/Phase 1/Vulnerability Disclosure Preparation",
+      "reference": "Annex I, Part II(2), Article 13(6)",
+      "activity": "Vulnerability triage and remediation planning",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-1-19",
+      "standard": "CRA",
+      "page": "CRA/Phase 1/Vulnerability Disclosure Preparation",
+      "reference": "Annex I, Part II(4)",
+      "activity": "Security advisory preparation",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-1-20",
+      "standard": "CRA",
+      "page": "CRA/Phase 1/Vulnerability Disclosure Preparation",
+      "reference": "Article 14",
+      "activity": "Regulatory reporting readiness",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-2-01",
+      "standard": "CRA",
+      "page": "CRA/Phase 2/Artifact Integrity and Secure Distribution",
+      "reference": "Annex I, Part I(2)(f)",
+      "activity": "Software integrity protection",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-2-02",
+      "standard": "CRA",
+      "page": "CRA/Phase 2/Artifact Integrity and Secure Distribution",
+      "reference": "Annex I, Part I(2)(c)",
+      "activity": "Secure update capability",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-2-03",
+      "standard": "CRA",
+      "page": "CRA/Phase 2/Artifact Integrity and Secure Distribution",
+      "reference": "Annex I, Part II(7)",
+      "activity": "Secure update distribution",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-2-04",
+      "standard": "CRA",
+      "page": "CRA/Phase 2/Artifact Integrity and Secure Distribution",
+      "reference": "Annex I, Part II(8)",
+      "activity": "Security update delivery and user information",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-2-05",
+      "standard": "CRA",
+      "page": "CRA/Phase 2/Artifact Integrity and Secure Distribution",
+      "reference": "Article 13(4), Annex VII(2)(c)",
+      "activity": "Build and release traceability",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-2-06",
+      "standard": "CRA",
+      "page": "CRA/Phase 2/Artifact Integrity and Secure Distribution",
+      "reference": "Annex I, Part I(2)(f)",
+      "activity": "Deployment integrity verification",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-2-07",
+      "standard": "CRA",
+      "page": "CRA/Phase 2/CRA Release Security Validation",
+      "reference": "Annex I, Part I(2)(a)",
+      "activity": "Known exploitable vulnerability checks",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-2-08",
+      "standard": "CRA",
+      "page": "CRA/Phase 2/CRA Release Security Validation",
+      "reference": "Annex I, Part II(3)",
+      "activity": "Security testing and validation",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-2-09",
+      "standard": "CRA",
+      "page": "CRA/Phase 2/CRA Release Security Validation",
+      "reference": "Annex I, Part I(2)(b), (d)–(g)",
+      "activity": "Secure configuration and data protection",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-2-10",
+      "standard": "CRA",
+      "page": "CRA/Phase 2/CRA Release Security Validation",
+      "reference": "Annex I, Part I(2)(h)–(l)",
+      "activity": "Product security and resilience",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-2-11",
+      "standard": "CRA",
+      "page": "CRA/Phase 2/CRA Release Security Validation",
+      "reference": "Article 13(2)–(4)",
+      "activity": "Risk-based release approval",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-2-12",
+      "standard": "CRA",
+      "page": "CRA/Phase 2/SBOM Generation and Management",
+      "reference": "Annex I, Part II(1)",
+      "activity": "SBOM generation",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-2-13",
+      "standard": "CRA",
+      "page": "CRA/Phase 2/SBOM Generation and Management",
+      "reference": "Annex I, Part II(1)",
+      "activity": "Software component identification",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-2-14",
+      "standard": "CRA",
+      "page": "CRA/Phase 2/SBOM Generation and Management",
+      "reference": "Annex I, Part II(1)–(2)",
+      "activity": "SBOM-based vulnerability analysis",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-2-15",
+      "standard": "CRA",
+      "page": "CRA/Phase 2/SBOM Generation and Management",
+      "reference": "Article 13(5), Annex I, Part II(1)",
+      "activity": "Third-party dependency traceability",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-2-16",
+      "standard": "CRA",
+      "page": "CRA/Phase 2/SBOM Generation and Management",
+      "reference": "Article 31, Annex VII(2)(b), (8)",
+      "activity": "SBOM retention and documentation",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-2-17",
+      "standard": "CRA",
+      "page": "CRA/Phase 2/Technical Documentation and Evidence",
+      "reference": "Article 13(12), Article 31",
+      "activity": "Technical documentation preparation",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-2-18",
+      "standard": "CRA",
+      "page": "CRA/Phase 2/Technical Documentation and Evidence",
+      "reference": "Annex VII(1)–(2)",
+      "activity": "Product and release documentation",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-2-19",
+      "standard": "CRA",
+      "page": "CRA/Phase 2/Technical Documentation and Evidence",
+      "reference": "Annex VII(3)–(4)",
+      "activity": "Cybersecurity risk and support-period documentation",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-2-20",
+      "standard": "CRA",
+      "page": "CRA/Phase 2/Technical Documentation and Evidence",
+      "reference": "Annex VII(6)",
+      "activity": "Security test evidence",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-2-21",
+      "standard": "CRA",
+      "page": "CRA/Phase 2/Technical Documentation and Evidence",
+      "reference": "Annex VII(2)(b), (8)",
+      "activity": "SBOM and vulnerability handling evidence",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-2-22",
+      "standard": "CRA",
+      "page": "CRA/Phase 2/Technical Documentation and Evidence",
+      "reference": "Article 13(12)–(13), Article 31",
+      "activity": "Documentation maintenance and retention",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-2-23",
+      "standard": "CRA",
+      "page": "CRA/Phase 2/Technical Documentation and Evidence",
+      "reference": "Articles 28–30, Article 32",
+      "activity": "Conformity assessment evidence",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-01",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/Affected-Product Identification",
+      "reference": "Annex I, Part II(1)",
+      "activity": "Affected-component identification",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-02",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/Affected-Product Identification",
+      "reference": "Article 13(8), Annex I, Part II(2)",
+      "activity": "Product vulnerability impact assessment",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-03",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/Affected-Product Identification",
+      "reference": "Annex I, Part II(1)–(2)",
+      "activity": "Release and deployment traceability",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-04",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/Affected-Product Identification",
+      "reference": "Annex I, Part II(2)",
+      "activity": "Vulnerability blast-radius assessment",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-05",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/Affected-Product Identification",
+      "reference": "Annex I, Part II(2), (4)",
+      "activity": "Remediation ownership and affected-product communication",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-06",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/Affected-Product Identification",
+      "reference": "Annex I, Part II(1)–(2)",
+      "activity": "Vulnerability status and exploitability documentation",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-07",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/CRA Continuous Vulnerability Management",
+      "reference": "Article 13(8)",
+      "activity": "Ongoing vulnerability management",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-08",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/CRA Continuous Vulnerability Management",
+      "reference": "Annex I, Part II(1)",
+      "activity": "Continuous component vulnerability identification",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-09",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/CRA Continuous Vulnerability Management",
+      "reference": "Annex I, Part II(2)",
+      "activity": "Vulnerability risk assessment and prioritization",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-10",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/CRA Continuous Vulnerability Management",
+      "reference": "Annex I, Part II(3)",
+      "activity": "Continuous security testing",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-11",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/CRA Continuous Vulnerability Management",
+      "reference": "Article 13(5), Annex I, Part II(1)–(2)",
+      "activity": "Third-party component vulnerability monitoring",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-12",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/CRA Continuous Vulnerability Management",
+      "reference": "Article 13(8), Annex I, Part II(2)",
+      "activity": "Vulnerability lifecycle tracking",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-13",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/Remediation and Security Updates",
+      "reference": "Annex I, Part II(2)",
+      "activity": "Vulnerability remediation",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-14",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/Remediation and Security Updates",
+      "reference": "Article 13(6)",
+      "activity": "Third-party vulnerability remediation coordination",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-15",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/Remediation and Security Updates",
+      "reference": "Annex I, Part II(2)",
+      "activity": "Dependency and application updates",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-16",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/Remediation and Security Updates",
+      "reference": "Annex I, Part II(2)",
+      "activity": "Separation of security and functionality updates",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-17",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/Remediation and Security Updates",
+      "reference": "Annex I, Part I(2)(c)",
+      "activity": "Security update capability",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-18",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/Remediation and Security Updates",
+      "reference": "Annex I, Part II(7)",
+      "activity": "Secure update distribution",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-19",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/Remediation and Security Updates",
+      "reference": "Annex I, Part II(8)",
+      "activity": "Timely update availability and user advisories",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-20",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/Remediation and Security Updates",
+      "reference": "Article 13(8)–(9)",
+      "activity": "Support-period security maintenance",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-21",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/Remediation and Security Updates",
+      "reference": "Annex I, Part II(2)–(3)",
+      "activity": "Remediation validation",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-22",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/Vulnerability Disclosure and Regulatory Reporting",
+      "reference": "Annex I, Part II(5)",
+      "activity": "Coordinated vulnerability disclosure",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-23",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/Vulnerability Disclosure and Regulatory Reporting",
+      "reference": "Annex I, Part II(6)",
+      "activity": "Vulnerability reporting channels",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-24",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/Vulnerability Disclosure and Regulatory Reporting",
+      "reference": "Annex I, Part II(4)",
+      "activity": "Public disclosure of fixed vulnerabilities",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-25",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/Vulnerability Disclosure and Regulatory Reporting",
+      "reference": "Article 14(1)–(2)",
+      "activity": "Actively exploited vulnerability reporting",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-26",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/Vulnerability Disclosure and Regulatory Reporting",
+      "reference": "Article 14(3)–(5)",
+      "activity": "Severe security incident reporting",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-27",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/Vulnerability Disclosure and Regulatory Reporting",
+      "reference": "Article 14(2), (4)",
+      "activity": "Regulatory notification timelines",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-28",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/Vulnerability Disclosure and Regulatory Reporting",
+      "reference": "Articles 14 and 16",
+      "activity": "Regulatory notification submission",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-29",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/Vulnerability Disclosure and Regulatory Reporting",
+      "reference": "Annex I, Part II(4), (8)",
+      "activity": "User security advisories",
+      "occurrence": 1,
+      "retired": false
+    },
+    {
+      "id": "CRA-3-30",
+      "standard": "CRA",
+      "page": "CRA/Phase 3/Vulnerability Disclosure and Regulatory Reporting",
+      "reference": "Article 13(6)",
+      "activity": "Upstream vulnerability coordination",
+      "occurrence": 1,
+      "retired": false
+    }
+  ]
+}
