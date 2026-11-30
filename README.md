@@ -4,7 +4,7 @@ This repo is for the Platform Engineering Special Interest Group (SIG)
 
 ## Contributors
 
-- Tracy Ragan (DeployHub) @TracyRagan
+- Tracy Ragan (DeployHub) @Tracy-Ragan-OMS
 - Andy Motta (EverOps) @andymotta
 - Liora Milbaum @lmilbaum
 - Joseph Shriner @shrinedogg
