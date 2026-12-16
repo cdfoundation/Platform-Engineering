@@ -141,7 +141,6 @@ The project draws on established platform engineering practices, open-source com
 - [Backstage](https://backstage.io/)
 - [OpenGitOps](https://opengitops.dev/)
 
-
 ## Who Should Join?
 
 Anyone interested in simplifying software development, delivery, and operations through platform engineering is encouraged to participate.
@@ -166,20 +165,16 @@ Visit the [CDF Platform Engineering GitHub Repository](https://github.com/cdfoun
 
 Platform engineering is most effective when teams can learn from one another. Every organization approaches software delivery differently, but many face the same challenges around developer onboarding, automation, infrastructure provisioning, deployment, and operations. By sharing working golden paths, reference architectures, and practical experiences, the community can help other teams avoid common pitfalls and accelerate adoption.
 
-
 ## Founding Contributors
 
 The CI/CD Cybersecurity initiative includes contributors from across the open-source and software delivery community.
 
 | Contributor | GitHub ID |
-|-------------|---------------------|
-| Jennifer Mulford |  |
+| ------------- | --------------------- |
+| Jennifer Mulford | |
 | Andy Motta | @andymotta |
 | Liora Milbaum | @lmilbaum |
 | Joseph Shriner | @shrinedogg |
 | Steve Fenton | @steve-fenton |
 | Tracy Ragan | @Tracy-Ragan-OMS |
 | Cameron Chubb | @HeyCamCam |
-
-
-

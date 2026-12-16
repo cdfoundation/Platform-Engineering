@@ -19,7 +19,7 @@ Our goal is simple: Make platform engineering knowledge, practical guidance, and
 By combining education with the Guide's open-source tooling recommendations and community-contributed golden paths, we hope to help teams move beyond understanding platform engineering concepts to implementing practical, automated, and self-service developer experiences.
 
 | Resource | Focus | Cost |
-|---|---|---|
+| --- | --- | --- |
 | [Platform Engineering: The Next DevOps Evolution](https://training.linuxfoundation.org/resources/platform-engineering-the-next-devops-evolution/) | Platform engineering fundamentals, internal developer platforms, self-service workflows, developer productivity | Free microlearning |
 | [Platform Engineering with WebAssembly and the Platform Harness Pattern](https://training.linuxfoundation.org/resources/platform-engineering-with-webassembly-and-the-platform-harness-pattern/) | Modular platforms, infrastructure abstraction, reusable components | Microcourse; access terms may vary |
 | [Introduction to DevOps and Site Reliability Engineering (LFS162)](https://training.linuxfoundation.org/training/introduction-to-devops-and-site-reliability-engineering-lfs162/) | DevOps practices, delivery automation, reliability, and operations | Free |
@@ -30,6 +30,3 @@ By combining education with the Guide's open-source tooling recommendations and 
 | [Managing Kubernetes Applications with Helm (LFS244)](https://training.linuxfoundation.org/cloud-containers/) | Helm, application packaging, and repeatable Kubernetes deployments | Paid |
 | [Monitoring Systems and Services with Prometheus (LFS241)](https://training.linuxfoundation.org/cloud-containers/) | Metrics, observability, and service monitoring | Paid |
 | [Certified Cloud Native Platform Engineering Associate (CNPA)](https://training.linuxfoundation.org/certification/certified-cloud-native-platform-engineering-associate-cnpa/) | Platform architecture, IDPs, self-service APIs, GitOps, observability, and developer experience | Paid certification |
-
-
-

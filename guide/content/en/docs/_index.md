@@ -4,7 +4,7 @@ weight: 1
 layout: docs
 ---
 
-
+<!-- markdownlint-disable MD033 MD041 -->
 <div style="text-align: center; width: 100%;">
 
   <img
@@ -18,6 +18,7 @@ layout: docs
   </h1>
 
 </div>
+<!-- markdownlint-enable MD033 MD041 -->
 
 ## Building Better Developer Experiences with Open-Source Golden Paths
 
@@ -155,15 +156,16 @@ If your team has created a successful golden path—or learned from one that pro
 - [Continuous Delivery Foundation GitHub](https://github.com/cdfoundation)
 - [Cloud Native Computing Foundation](https://www.cncf.io/)
 
-
 ## Disclaimer
 
 This guide is intended as a community reference and educational resource. The examples and recommendations should be evaluated and adapted to each organization's technical environment, operational requirements, and policies. Inclusion of a project or approach does not constitute endorsement by the Continuous Delivery Foundation or the Linux Foundation.
 
 This project is hosted by the [Continuous Delivery Foundation](https://cd.foundation/).
 
+<!-- markdownlint-disable MD033 -->
 <img
   src="/images/cdf-stacked-color.png"
   alt="Continuous Delivery Foundation"
   style="display: block; margin: 0 auto 20px auto; width: 360px; max-width: 100%; height: auto;"
 />
+<!-- markdownlint-enable MD033 -->
